@@ -5,41 +5,40 @@ tags:
   - version-control
 ---
 
-# Git and GitHub Desktop
+**Git** saves snapshots of a project over time, so I can see what changed and go back if something breaks. **GitHub** is the website that stores those snapshots online, and **GitHub Desktop** is the app I use to work with Git without typing commands.
 
-**Git** is a version control system. It saves snapshots of my project over time, so I can see what changed, undo mistakes, and keep a backup online. **GitHub** is the website that stores those snapshots, and **GitHub Desktop** is the app I use to work with Git without typing commands.
+## How I Started
+
+I started using GitHub through BusyBee. I was creating my own business application, app, and website to freelance.
 
 ## Key Terms
 
 - **Repository (repo):** a project folder that Git tracks.
 - **Commit:** a saved snapshot with a short message describing the change.
-- **Push:** uploads my local commits to GitHub.
-- **Pull / Fetch:** downloads changes from GitHub to my computer.
-- **Branch:** a separate line of work, so I can try something without breaking `main`.
+- **Push:** uploads my commits to GitHub.
+- **Branch:** a separate line of work, so changes don't break `main`.
 
-## My Everyday Workflow in GitHub Desktop
+## My Workflow in GitHub Desktop
+
+Before I commit, I look at my changes so I know exactly what I'm saving.
 
 1. Make changes in [[tools-and-setup/visual-studio-code|VS Code]] and save the files.
-2. Open GitHub Desktop and review each file in the **Changes** tab. The green and red lines show exactly what was added or removed.
-3. Uncheck any file I don't want in this commit.
-4. Type a short summary, like "Add login screen layout."
-5. Click **Commit to main**.
-6. Click **Push origin** to send the commit to GitHub.
+2. Open GitHub Desktop and look over the changes in the **Changes** tab.
+3. Type a short message that says what changed.
+4. Click **Commit to main**.
+5. Click **Push origin** to send it to GitHub.
 
-### Writing Good Commit Messages
+## Keeping Things Private
 
-I write commit messages as commands that describe one change, like "Fix crash when profile photo is empty." A message like "update" or "stuff" makes the history useless later, because I can't tell which commit broke something.
+> I make sure that everything, my repos and my API keys, are kept private.
 
-## What Not to Commit
+### What Stays Out of a Repo
 
-A `.gitignore` file tells Git which files to skip. In my projects it always includes:
+A `.gitignore` file tells Git which files to skip, like:
 
-- `node_modules/`, which npm can rebuild at any time (see [[tools-and-setup/node-and-npm|Node.js and npm]])
-- `.env` files that hold API keys and passwords
-- `.DS_Store`, the hidden folder-settings file macOS creates
-
-> **Warning:** If a secret key ever gets pushed to a public repo, deleting the file is not enough, because it's still in the commit history. Treat the key as leaked: create a new one and turn off the old one right away.
+- `node_modules/`, which npm can download again (see [[tools-and-setup/node-and-npm|Node.js and npm]])
+- `.env` files that hold API keys
 
 ## How This Knowledge Base Uses Git
 
-This site is a Git repo too. Every time I push from GitHub Desktop, GitHub Actions rebuilds the site and publishes it to GitHub Pages, so pushing is also how I publish. Setting up the repo is step two of my [[tools-and-setup/new-project-checklist|New Project Setup Checklist]].
+This site is a Git repo too. When I push from GitHub Desktop, GitHub rebuilds the site and publishes it, so pushing is how I publish. Setting up the repo is one of the steps in my [[tools-and-setup/new-project-checklist|New Project Setup Checklist]].

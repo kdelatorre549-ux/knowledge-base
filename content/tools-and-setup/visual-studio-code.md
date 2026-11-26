@@ -5,42 +5,30 @@ tags:
   - editor
 ---
 
-# Visual Studio Code
+Visual Studio Code (VS Code) is the code editor I use for my app work. I've been using it for about two years now.
 
-Visual Studio Code (VS Code) is the free code editor I use for almost all of my app work. It runs on Mac, Windows, and Linux, and it can be shaped into whatever I need through extensions. When I build my React Native apps with [[tools-and-setup/expo-and-react-native|Expo]], VS Code is where I write the screens, edit configuration files, and run commands.
+## How I Learned It
 
-## Why I Use It
+I learned how to use VS Code through YouTube. I also learned Python and scripting through YouTube, from people like Zach Gallagher, and I learned how to read scripts and Python through the library. I have had a lot of trouble and errors while building code. Building my app BusyBee is really how I learned to use VS Code.
 
-- **Built-in terminal.** I can run [[tools-and-setup/node-and-npm|Node.js and npm]] commands like `npx expo start` without leaving the editor.
-- **Extensions.** Linting, formatting, and framework support are one install away.
-- **IntelliSense.** Autocomplete suggests props, imports, and function names as I type, which saves me from a lot of typos.
-- **Source control view.** It shows which files changed, although I usually commit with [[tools-and-setup/git-and-github-desktop|GitHub Desktop]] because I like reviewing my changes there.
+## What I Use It For
 
-## My Setup
+I use VS Code the most for:
 
-### Extensions I Install First
+- Writing the app screens
+- Running commands in the terminal, like the [[tools-and-setup/node-and-npm|npm]] and [[tools-and-setup/expo-and-react-native|Expo]] commands
+- Editing the Markdown files for this knowledge base
+- Reviewing my scripts and having it point out any errors
 
-1. **ESLint** flags errors and risky code while I type.
-2. **Prettier** formats my code the same way every time.
-3. **Expo Tools** adds autocomplete for `app.json` and other Expo config files.
-4. **Error Lens** shows error messages right on the line where the problem is.
+> VS Code helps me because it lets me review everything, and it connects smoothly to Expo Go, so I can see everything hands-on.
 
-### Settings Worth Changing
+### Extensions I Use
 
-- Turn on **Format On Save** so Prettier cleans up a file every time I save it.
-- Set **Auto Save** to `afterDelay` so I never lose work if I switch apps.
-- Use a **tab size of 2** spaces, which is the usual style for JavaScript and TypeScript projects.
+1. **GitHub**, for working with my repositories. I usually commit with [[tools-and-setup/git-and-github-desktop|GitHub Desktop]], though.
+2. **Figma for VS Code**, which brings my Figma designs into the editor.
 
-## Shortcuts I Use Every Day (Mac)
+## Where I Still Get Stuck
 
-| Shortcut | What it does |
-| --- | --- |
-| `Cmd + Shift + P` | Opens the Command Palette to search for any command |
-| `Cmd + P` | Quick Open, to jump to a file by name |
-| ``Ctrl + ` `` | Shows or hides the terminal |
-| `Shift + Option + F` | Formats the current file |
-| `Cmd + D` | Selects the next match of the highlighted word |
+Sometimes I have issues with errors. It can be confusing to figure out where an error is coming from, or what I need to revise.
 
-> **Tip:** Always open the whole project folder (File → Open Folder) instead of a single file. VS Code needs the folder to find `package.json`, run the terminal in the right place, and give accurate autocomplete.
-
-When I start a new app, opening the folder in VS Code is one of the first steps in my [[tools-and-setup/new-project-checklist|New Project Setup Checklist]].
+Opening my project in VS Code is one of the first steps in my [[tools-and-setup/new-project-checklist|New Project Setup Checklist]].

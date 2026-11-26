@@ -5,46 +5,34 @@ tags:
   - javascript
 ---
 
-# Node.js and npm
+**Node.js** lets JavaScript run on a computer instead of only inside a web browser. The Expo tools I use in [[tools-and-setup/expo-and-react-native|Expo and React Native]] run on it. **npm** (Node Package Manager) comes with Node.js and downloads the packages that a project needs.
 
-**Node.js** lets JavaScript run on my computer instead of only inside a web browser. Almost every tool I use for app development depends on it, including the Expo command line tools described in [[tools-and-setup/expo-and-react-native|Expo and React Native]]. **npm** (Node Package Manager) comes bundled with Node.js. It downloads the libraries, or "packages," that my projects need.
+## The Command I Use Most
 
-## Installing Node.js
-
-I install the **LTS** (Long-Term Support) version from the official Node.js website because it is the most stable choice and is what most tools are tested against. After installing, I check that everything worked by running these commands in the [[tools-and-setup/visual-studio-code|VS Code]] terminal:
+The command I run the most is:
 
 ```bash
-node -v
-npm -v
+npx expo start
 ```
 
-If both commands print a version number, Node.js and npm are ready.
-
-## Files npm Creates
-
-### package.json
-
-This file is the project's ID card. It lists the app's name, its dependencies, and its **scripts**, which are shortcuts for commands I run often.
-
-### package-lock.json
-
-This file records the exact version of every installed package so the project installs the same way on any computer. I always commit it to Git.
-
-### node_modules
-
-This folder holds the downloaded packages and can contain thousands of files. It should **never** be committed. It belongs in `.gitignore`, which I explain in [[tools-and-setup/git-and-github-desktop|Git and GitHub Desktop]].
-
-## Commands I Use Most
-
-- `npm install` installs everything listed in `package.json`.
-- `npm install package-name` adds a new package to the project.
-- `npm run script-name` runs one of the project's scripts.
-- `npx tool-name` runs a tool without installing it globally.
+I run it in the [[tools-and-setup/visual-studio-code|VS Code]] terminal to start my app so I can open it in Expo Go.
 
 #### npm vs. npx
 
-`npm` *installs and manages* packages, while `npx` *runs* a package's command. For example, `npx create-expo-app@latest` downloads the newest project creator, runs it once, and leaves nothing extra installed on my computer.
+`npm` installs and manages packages, while `npx` runs a package's command without installing it on the whole computer.
 
-> **Tip:** In Expo projects, I use `npx expo install` instead of `npm install` for libraries like the camera or maps. Expo picks the version that matches my SDK, which prevents a lot of "incompatible version" errors.
+## My Package Error
 
-When a project acts strangely after an update, deleting `node_modules` and running `npm install` again fixes the problem more often than you'd expect.
+I have had an npm package error, but it was because I downloaded the package for the wrong software. Some packages have to be downloaded for the right computer. Mine is a MacBook, so it has to be the Mac version. It also has to be updated properly.
+
+## What Confused Me About Packages
+
+### package.json and node_modules
+
+`package.json` lists the packages a project needs, and the `node_modules` folder is where npm downloads them. `node_modules` should not be committed, which I cover in [[tools-and-setup/git-and-github-desktop|Git and GitHub Desktop]].
+
+When it comes to downloading packages, I have to understand why specific packages are necessary. Sometimes I understand why, because it's a step I need for my apps or VS Code to work.
+
+> Sometimes I would skip these steps, and I would get errors because of skipping them. I wouldn't get access to my applications or be able to view my work in VS Code.
+
+That is why installing packages is one of the steps in my [[tools-and-setup/new-project-checklist|New Project Setup Checklist]].

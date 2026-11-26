@@ -6,46 +6,32 @@ tags:
   - react-native
 ---
 
-# Expo and React Native
+**React Native** lets me build iPhone and Android apps with JavaScript. **Expo** is a set of tools built on top of React Native that makes it easier to start, run, and test an app. I use both to build BusyBee.
 
-**React Native** lets me build iPhone and Android apps with JavaScript and React. Instead of drawing web pages, it turns my components into real native buttons, text, and lists, so the app looks and feels like it belongs on the phone. **Expo** is a framework and set of tools built on top of React Native. It handles the hardest parts of setup, so I can go from an idea to an app running on my phone in a few minutes.
+## Why I Chose Expo and React Native
 
-## Starting a New Project
+Expo Go is entirely free, and you get to review your revisions right away. React Native works hand in hand with Expo Go, meaning you can review, test, and sample everything. It also works perfectly with Apple devices.
 
-With [[tools-and-setup/node-and-npm|Node.js]] installed, I create and run a project from the terminal:
+## How I Test My Apps
+
+I start my app from the [[tools-and-setup/visual-studio-code|VS Code]] terminal with:
 
 ```bash
-npx create-expo-app@latest my-app
-cd my-app
 npx expo start
 ```
 
-The last command starts a development server and shows a QR code.
+The command comes from [[tools-and-setup/node-and-npm|Node.js and npm]]. From there, I have a few ways to test:
 
-### Running the App
+- **Expo Go** on my phone, to review my revisions
+- **The iOS Simulator** on my Mac, to test everything on a computer
+- **TestFlight**, so testers can truly test the app on their own iPhones. All you need is a TestFlight account to review the revisions.
 
-- **On my phone:** scan the QR code with the **Expo Go** app.
-- **On the iOS Simulator:** press `i` in the terminal (this needs Xcode on a Mac).
-- **On an Android emulator:** press `a` (this needs Android Studio).
+### Touching vs. Clicking
 
-When I save a file in [[tools-and-setup/visual-studio-code|VS Code]], the app reloads almost instantly. This is called Fast Refresh.
+> Sometimes on your computer, when you touch everything with a mouse, it works completely different than when you're working with it on your phone.
 
-## Project Structure
+Items work a little bit differently when you're touching them versus clicking them. Going from the simulator on a computer to TestFlight on a real phone, some things may change, and screens may vary.
 
-New Expo projects use **Expo Router**, which turns files into screens:
+## Publishing to the App Store
 
-- `app/index.tsx` is the home screen.
-- `app/_layout.tsx` wraps the screens and sets up navigation, like tabs or stacks.
-- `app/profile.tsx` automatically becomes a `/profile` screen.
-- `assets/` holds images, fonts, and the app icon.
-- `app.json` stores the app's name, icon, and other settings.
-
-### Expo Go vs. Development Builds
-
-Expo Go is perfect for getting started, but it only includes a fixed set of native libraries. Once an app needs a custom native package, I switch to a **development build**, which is my own version of Expo Go that includes my app's exact libraries.
-
-> **Lesson learned:** Test on a real phone early. Some things, like the keyboard covering a text input or the notch hiding a header, only show up on a physical device.
-
-## Getting to the App Store
-
-When the app is ready, **EAS Build** creates the iOS and Android files in the cloud, and **EAS Submit** uploads them to the stores. I keep my publishing notes in [[launch-and-growth/index|Launch & Growth]]. For the full start-to-finish setup, see my [[tools-and-setup/new-project-checklist|New Project Setup Checklist]].
+I have submitted an app to the App Store: Travel AI Pro. It is pending review, and it has gone through multiple versions. I keep my publishing notes in [[launch-and-growth/index|Launch & Growth]]. For the full setup from the start, see my [[tools-and-setup/new-project-checklist|New Project Setup Checklist]].
