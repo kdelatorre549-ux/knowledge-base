@@ -6,6 +6,8 @@ tags:
   - react-native
 ---
 
+# Expo and React Native
+
 **React Native** lets me build iPhone and Android apps with JavaScript and React. Instead of drawing web pages, it turns my components into real native buttons, text, and lists, so the app looks and feels like it belongs on the phone. **Expo** is a framework and set of tools built on top of React Native. It handles the hardest parts of setup, so I can go from an idea to an app running on my phone in a few minutes.
 
 ## Starting a New Project

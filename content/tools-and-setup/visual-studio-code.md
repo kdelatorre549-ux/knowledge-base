@@ -5,6 +5,8 @@ tags:
   - editor
 ---
 
+# Visual Studio Code
+
 Visual Studio Code (VS Code) is the free code editor I use for almost all of my app work. It runs on Mac, Windows, and Linux, and it can be shaped into whatever I need through extensions. When I build my React Native apps with [[tools-and-setup/expo-and-react-native|Expo]], VS Code is where I write the screens, edit configuration files, and run commands.
 
 ## Why I Use It

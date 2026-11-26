@@ -5,6 +5,8 @@ tags:
   - javascript
 ---
 
+# Node.js and npm
+
 **Node.js** lets JavaScript run on my computer instead of only inside a web browser. Almost every tool I use for app development depends on it, including the Expo command line tools described in [[tools-and-setup/expo-and-react-native|Expo and React Native]]. **npm** (Node Package Manager) comes bundled with Node.js. It downloads the libraries, or "packages," that my projects need.
 
 ## Installing Node.js
