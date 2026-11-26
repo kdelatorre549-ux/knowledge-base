@@ -5,8 +5,6 @@ tags:
   - version-control
 ---
 
-# Git and GitHub Desktop
-
 **Git** is a version control system. It saves snapshots of my project over time, so I can see what changed, undo mistakes, and keep a backup online. **GitHub** is the website that stores those snapshots, and **GitHub Desktop** is the app I use to work with Git without typing commands.
 
 ## Key Terms
