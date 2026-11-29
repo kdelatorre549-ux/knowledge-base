@@ -18,6 +18,14 @@ I started using GitHub through BusyBee. I was creating my own business applicati
 - **Push:** uploads my commits to GitHub.
 - **Branch:** a separate line of work, so changes don't break `main`.
 
+## The Three Areas of a Git Project
+
+This diagram helped me understand what GitHub Desktop is doing behind the scenes. My edits start in the **working directory**, checking a file in the Changes tab puts it in the **staging area**, and clicking **Commit** saves it into the **.git directory** (the repository).
+
+![[assets/git-three-areas.png]]
+
+*Diagram from [Pro Git](https://git-scm.com/book/en/v2) by Scott Chacon and Ben Straub, licensed under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).*
+
 ## My Workflow in GitHub Desktop
 
 Before I commit, I look at my changes so I know exactly what I'm saving.
@@ -42,3 +50,11 @@ A `.gitignore` file tells Git which files to skip, like:
 ## How This Knowledge Base Uses Git
 
 This site is a Git repo too. When I push from GitHub Desktop, GitHub rebuilds the site and publishes it, so pushing is how I publish. Setting up the repo is one of the steps in my [[tools-and-setup/new-project-checklist|New Project Setup Checklist]].
+
+## Further Reading
+
+The "Getting Started" chapter of *Pro Git* explains version control, what Git is, and first-time setup. I keep a copy here so I can come back to it.
+
+![[assets/pro-git-getting-started.pdf]]
+
+*Excerpt from [Pro Git](https://git-scm.com/book/en/v2) by Scott Chacon and Ben Straub, licensed under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/).*
