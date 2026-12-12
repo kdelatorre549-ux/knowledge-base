@@ -1,5 +1,6 @@
 ---
 title: Tools & Setup
+date: 2026-11-25
 ---
 The development environment I use: editors, frameworks, version control, and project setup steps.
 

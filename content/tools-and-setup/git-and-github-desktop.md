@@ -1,5 +1,6 @@
 ---
 title: Git and GitHub Desktop
+date: 2026-11-25
 tags:
   - tools
   - version-control

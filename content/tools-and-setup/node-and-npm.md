@@ -1,5 +1,6 @@
 ---
 title: Node.js and npm
+date: 2026-11-25
 tags:
   - tools
   - javascript

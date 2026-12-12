@@ -1,5 +1,6 @@
 ---
 title: Expo and React Native
+date: 2026-11-25
 tags:
   - tools
   - mobile

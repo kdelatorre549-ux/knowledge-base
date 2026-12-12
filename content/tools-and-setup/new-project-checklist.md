@@ -1,5 +1,6 @@
 ---
 title: New Project Setup Checklist
+date: 2026-11-25
 tags:
   - tools
   - checklist

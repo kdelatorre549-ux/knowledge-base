@@ -1,5 +1,6 @@
 ---
 title: "Analyzing an Organizing System: MDN Web Docs"
+date: 2026-11-29
 tags:
   - organizing-systems
   - analysis
@@ -80,3 +81,7 @@ Together, these let a user move **up** (to the category), **sideways** (to simil
 ## Conclusion
 
 MDN uses a strict, consistent hierarchy with facets by documentation type, plus layered links between pages. That design makes it very effective for quick lookup by working developers. Its main trade-off is that beginners need search and the *Learn* section to find their way in.
+
+## How This Shaped My Own Knowledge Base
+
+Studying MDN changed how I organized this site. Like MDN, every category here has an index page that works like a breadcrumb parent, and pages link sideways to related topics. Back to [[planning-and-ideas/index|Planning & Ideas]].
